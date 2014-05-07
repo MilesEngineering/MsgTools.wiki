@@ -14,5 +14,5 @@ Project Management     | [targetprocess](https://milesengineering.tpondemand.com
 Build System           | Makefiles
 Scripting Language     | Python3
 Cross platform toolkit | Qt 4/5
-GUI language           | C++/Qt5, Python3/PySide
+GUI language           | C++/Qt5, Python3/[PySide](http://qt-project.org/wiki/PySide)
 Message Definitions    | YAML/JSON
