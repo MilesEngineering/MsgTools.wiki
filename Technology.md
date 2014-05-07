@@ -2,19 +2,17 @@ The code generator is written in Python3, and supports reading message definitio
 
 The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform, and Qt has been chosen as the toolkit.  For C++, Qt 5.x can be used, but currently PySide doesn't support Qt5, so PySide Python applications must use Qt4.  PyQt supports only Qt5, but is only available with GPL and commercial licenses, not LPGPL.
 
-There's a Continuous Integrations server at https://travis-ci.org/MilesEngineering/MsgTools.
-
 Currently builds are created and tests are run using Makefiles.  There's talk of switching to SCons or Waf to reduce the number of external dependencies.
 
-Project Management is done with targetprocess, .
-
 In summary:
-Item   | Technology
--------|-----------
-Revision Control | [Git/Github](https://github.com/MilesEngineering/MsgTools/)
+
+Item | Technology
+-----------------------| -------------------------------------------------------------
+Revision Control       | [Git/Github](https://github.com/MilesEngineering/MsgTools/)
 Continuous Integration | [Travis-CI](https://travis-ci.org/MilesEngineering/MsgTools)
-Project Management | [targetprocess](https://milesengineering.tpondemand.com)
-Build System | Makefiles
-Scripting Language | Python3
+Project Management     | [targetprocess](https://milesengineering.tpondemand.com)
+Build System           | Makefiles
+Scripting Language     | Python3
 Cross platform toolkit | Qt 4/5
-GUI language | C++/Qt5, Python3/PySide
+GUI language           | C++/Qt5, Python3/PySide
+Message Definitions    | YAML/JSON
