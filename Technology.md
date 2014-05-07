@@ -4,4 +4,17 @@ The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform,
 
 There's a Continuous Integrations server at https://travis-ci.org/MilesEngineering/MsgTools.
 
-Currently builds are created and tests are run using Makefiles.  There's talk of switching to SCons or Waf to reduce the number of external dependancies.
+Currently builds are created and tests are run using Makefiles.  There's talk of switching to SCons or Waf to reduce the number of external dependencies.
+
+Project Management is done with targetprocess, .
+
+In summary:
+Item   | Technology
+-------|-----------
+Revision Control | [Git/Github](https://github.com/MilesEngineering/MsgTools/)
+Continuous Integration | [Travis-CI](https://travis-ci.org/MilesEngineering/MsgTools)
+Project Management | [targetprocess](https://milesengineering.tpondemand.com)
+Build System | Makefiles
+Scripting Language | Python3
+Cross platform toolkit | Qt 4/5
+GUI language | C++/Qt5, Python3/PySide
