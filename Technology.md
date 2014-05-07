@@ -1,0 +1,3 @@
+The code generator is written in Python3, and supports reading message definitions in JSON and YAML.  Because Python's JSON and YAML parsing outputs Python Dictionaries, it's trivial to support both.
+
+The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform, and Qt has been chosen as the toolkit.  For C++, Qt 5.x can be used, but currently PySide doesn't support Qt5, so PySide Python applications must use Qt4.  PyQt supports only Qt5, but is only available with GPL and commercial licenses, not LPGPL.
