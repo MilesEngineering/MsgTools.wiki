@@ -10,7 +10,7 @@ Item | Technology
 -----------------------| -------------------------------------------------------------
 Revision Control       | [Git/Github](https://github.com/MilesEngineering/MsgTools/)
 Continuous Integration | [Travis-CI](https://travis-ci.org/MilesEngineering/MsgTools)
-Project Management     | [targetprocess](https://milesengineering.tpondemand.com)
+Project Management     | Formerly [targetprocess](https://milesengineering.tpondemand.com), evaluating replacements
 Build System           | Makefiles
 Scripting Language     | Python3
 Cross platform toolkit | Qt 4/5
