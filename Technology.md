@@ -4,7 +4,14 @@ The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform,
 
 Currently builds are created and tests are run using Makefiles.  There's talk of switching to SCons or Waf to reduce the number of external dependencies.
 
-In summary:
+### Yaml
+
+Yaml has to be installed specifically for Python3.
+On Ubuntu, use:
+
+> sudo apt-get install python3-yaml
+
+## In summary:
 
 Item | Technology
 -----------------------| -------------------------------------------------------------
