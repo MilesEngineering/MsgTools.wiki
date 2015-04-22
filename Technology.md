@@ -11,6 +11,12 @@ On Ubuntu, use:
 
 > sudo apt-get install python3-yaml
 
+
+#### PySide Linker Errors
+
+http://stackoverflow.com/questions/18369516/pyside-import-error-on-ubuntu-13-04
+
+
 ## In summary:
 
 Item | Technology
