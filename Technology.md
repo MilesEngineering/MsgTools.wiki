@@ -1,6 +1,6 @@
 The code generator is written in Python3, and supports reading message definitions in JSON and YAML.  Because Python's JSON and YAML parsing outputs Python Dictionaries, it's trivial to support both.
 
-The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform, and Qt has been chosen as the toolkit.  For C++, Qt 5.x can be used, but currently PySide doesn't support Qt5, so PySide Python applications must use Qt4.  PyQt supports only Qt5, but is only available with GPL and commercial licenses, not LPGPL.
+The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform, and Qt has been chosen as the toolkit.  For C++, Qt 5.x must be used, but currently PySide doesn't support Qt5, so PySide Python applications must use Qt4.  PyQt supports only Qt5, but is only available with GPL and commercial licenses, not LPGPL.  The C++ code uses features from C++11, so gcc >= 4.8 is required.
 
 Currently builds are created and tests are run using Makefiles.  There's talk of switching to SCons or Waf to reduce the number of external dependencies.
 
@@ -26,6 +26,7 @@ Continuous Integration | [Travis-CI](https://travis-ci.org/MilesEngineering/MsgT
 Project Management     | Formerly [targetprocess](https://milesengineering.tpondemand.com), evaluating replacements
 Build System           | Makefiles
 Scripting Language     | Python3
-Cross platform toolkit | Qt 4/5
+Cross platform toolkit | Qt
 GUI language           | C++/Qt5, Python3/[PySide](http://qt-project.org/wiki/PySide)
 Message Definitions    | YAML/JSON
+C++ compiler           | gcc >= 4.8
