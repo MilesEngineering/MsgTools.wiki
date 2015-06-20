@@ -29,4 +29,4 @@ Scripting Language     | Python3
 Cross platform toolkit | Qt
 GUI language           | C++/Qt5, Python3/[PySide](http://qt-project.org/wiki/PySide)
 Message Definitions    | YAML/JSON
-C++ compiler           | gcc >= 4.8
+C++ compiler           | gcc >= 4.8 (for C++11 support)
