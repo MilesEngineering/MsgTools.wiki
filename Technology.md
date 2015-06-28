@@ -8,7 +8,9 @@ Currently builds are created and tests are run using Makefiles.  There's talk of
 Several Ubuntu packages need to be installed:
 
 > sudo apt-get install qt5-default
+
 > sudo apt-get install python3-pyside
+
 > sudo apt-get install python3-yaml
 
 
