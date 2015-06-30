@@ -13,6 +13,10 @@ Several Ubuntu packages need to be installed:
 
 > sudo apt-get install python3-yaml
 
+> sudo apt-get install python3-numpy
+
+> sudo pip3 install pyqtgraph
+
 
 #### PySide Linker Errors
 
