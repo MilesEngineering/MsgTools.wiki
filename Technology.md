@@ -30,7 +30,9 @@ http://docs.pylint.org/tutorial.html
 
 Install PyLint (Ubuntu):
 
->sudo apt-get install pylint
+As usual, make sure you install pylint for Python 3. The default commands will install pylint for python 2. Use Pip3:
+
+>sudo pip3 install pylint
 
 
 
