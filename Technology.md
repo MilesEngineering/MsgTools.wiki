@@ -24,6 +24,10 @@ http://stackoverflow.com/questions/18369516/pyside-import-error-on-ubuntu-13-04
 
 ### Pylint configuration
 
+Read the basic Pylint tutorial, very useful:
+
+http://docs.pylint.org/tutorial.html
+
 Install PyLint (Ubuntu):
 
 >sudo apt-get install pylint
