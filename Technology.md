@@ -7,15 +7,13 @@ Currently builds are created and tests are run using Makefiles.  There's talk of
 ### Ubuntu packages
 Several Ubuntu packages need to be installed:
 
-> sudo apt-get install qt5-default
+> sudo apt-get install qt5-default python3-pyside python3-yaml python3-numpy
 
-> sudo apt-get install python3-pyside
+### Other python packages:
 
-> sudo apt-get install python3-yaml
+As usual, make sure you install pylint for Python 3. The default commands will install pylint for python 2. Use Pip3:
 
-> sudo apt-get install python3-numpy
-
-> sudo pip3 install pyqtgraph
+> sudo pip3 install pyqtgraph pylint
 
 
 #### PySide Linker Errors
@@ -27,13 +25,6 @@ http://stackoverflow.com/questions/18369516/pyside-import-error-on-ubuntu-13-04
 Read the basic Pylint tutorial, very useful:
 
 http://docs.pylint.org/tutorial.html
-
-Install PyLint (Ubuntu):
-
-As usual, make sure you install pylint for Python 3. The default commands will install pylint for python 2. Use Pip3:
-
->sudo pip3 install pylint
-
 
 
 ## In summary:
