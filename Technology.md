@@ -33,7 +33,7 @@ Item | Technology
 -----------------------| -------------------------------------------------------------
 Revision Control       | [Git/Github](https://github.com/MilesEngineering/MsgTools/)
 Continuous Integration | [Travis-CI](https://travis-ci.org/MilesEngineering/MsgTools)
-Project Management     | Formerly [targetprocess](https://milesengineering.tpondemand.com), evaluating replacements
+Issue Tracker          | [Trello](https://trello.com/b/6FB7KI6j/message-tools-project)
 Build System           | Makefiles
 Scripting Language     | Python3
 Cross platform toolkit | Qt
