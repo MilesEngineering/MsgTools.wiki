@@ -6,12 +6,19 @@ Currently builds are created and tests are run using Makefiles.
 
 ### Ubuntu packages
 Several Ubuntu packages need to be installed:
-
 > sudo apt-get install qt5-default python3-pyqt4 python3-yaml python3-numpy
 
-### Other python packages:
-
+Other python packages:
 > sudo pip3 install pyqtgraph pylint
+
+### Windows Installers
+For Windows, you'll need:
+* [cygwin](https://cygwin.com/setup-x86.exe) with python (to invoke the code generator)
+* Qt (for GUI applications. you probably want [Qt 5.7 mingw](https://download.qt.io/official_releases/qt/5.7/5.7.0/qt-opensource-windows-x86-mingw530-5.7.0.exe), not cygwin Qt)
+* Python (for GUI applications. you probably want [Miniconda](http://conda.pydata.org/miniconda.html)/Anaconda)
+
+To install the required Python packages with conda, open a conda prompt and do:
+> conda install pyqt pyqtgraph
 
 ## In summary:
 
