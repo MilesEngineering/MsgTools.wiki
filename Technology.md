@@ -30,6 +30,6 @@ Issue Tracker          | [Trello](https://trello.com/b/6FB7KI6j/message-tools-pr
 Build System           | Makefiles
 Scripting Language     | Python3
 Cross platform toolkit | Qt
-GUI language           | C++/Qt5, Python3/[PyQt](https://wiki.python.org/moin/PyQt)
+GUI language           | C++/Qt5, Python3/[PyQt5](https://wiki.python.org/moin/PyQt)
 Message Definitions    | YAML/JSON
 C++ compiler           | gcc >= 4.8 (for C++11 support)
