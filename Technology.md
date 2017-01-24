@@ -13,7 +13,7 @@ Other python packages:
 
 ### Windows Installers
 For Windows, you'll need:
-* [cygwin](https://cygwin.com/setup-x86.exe) with python (to invoke the code generator)
+* [cygwin](https://cygwin.com/setup-x86.exe) with python3 and python3-yaml (to invoke the code generator)
 * Qt (for GUI applications. you probably want [Qt 5.7 mingw](https://download.qt.io/official_releases/qt/5.7/5.7.0/qt-opensource-windows-x86-mingw530-5.7.0.exe), not cygwin Qt)
 * Python (for GUI applications. you probably want [Miniconda](http://conda.pydata.org/miniconda.html)/Anaconda)
 
