@@ -20,6 +20,9 @@ For Windows, you'll need:
 To install the required Python packages with conda, open a conda prompt and do:
 > conda install pyqt pyqtgraph
 
+### OS X
+For OS X, you'll also need python3 and Qt.  If you get an error when building gmock, cd to the gmock directory, and do
+> CPPFLAGS=-DGTEST_USE_OWN_TR1_TUPLE=1 make -f MsgTools.mk
 ## In summary:
 
 Item | Technology
