@@ -9,4 +9,4 @@
 
 **Getting Started**
 
-* [[Message Syntax]]
+* [Message Syntax](http://htmlpreview.github.io/?https://github.com/MilesEngineering/MsgTools/blob/master/Docs/MessageSyntax.html)
