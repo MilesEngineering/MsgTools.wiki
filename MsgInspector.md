@@ -1,0 +1,3 @@
+Message Inspector is a generic tool used to display received messages.  Once a message is defined, it is usable in MsgInspector.  There is no need to update MsgInspector source code to make it understand new messages, it is done automatically using [Reflection](https://en.wikipedia.org/wiki/Reflection_(computer_programming)).
+
+MsgInspector is a GUI app (written in Python3 with Qt5) that displays a time sequence of all received messages, with each message type displayed in a separate UI tab.
