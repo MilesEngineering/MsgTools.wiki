@@ -2,11 +2,12 @@
 * [[Overview]]
 * [[Why MsgTools?]]
 * [[Architecture]]
+* [[Technology]]
 * [[MsgTools alternatives]]
 
 **Installation**
 
-* [[Technology]]
+* [[Prerequisites]]
 
 **Getting Started**
 
