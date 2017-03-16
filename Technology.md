@@ -2,28 +2,6 @@ The code generator is written in Python, and supports reading message definition
 
 The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform, and Qt5 has been chosen as the toolkit.  For both C++ and Python, Qt 5.x must be used.  Python GUI applications require Python3.  The C++ code uses features from C++11, so gcc >= 4.8 is required.  The main development platforms are linux, specifically Ubuntu 16.04, and cygwin on Windows 10.  For windows platforms, it is recommended to use native Qt and native Python (preferably miniconda/anaconda), not cygwin Python.
 
-Currently builds are created and tests are run using Makefiles.
-
-### Ubuntu packages
-Several Ubuntu packages need to be installed:
-> sudo apt-get install qt5-default python3-pyqt5 python3-yaml python3-numpy
-
-Other python packages:
-> sudo pip3 install pyqtgraph pylint
-
-### Windows Installers
-For Windows, you'll need:
-* [cygwin](https://cygwin.com/setup-x86.exe) with python3 and python3-yaml (to invoke the code generator)
-* Qt (for GUI applications. you want [Qt 5.8 mingw](https://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe), not cygwin Qt)
-* Python (for GUI applications. you probably want [Miniconda](http://conda.pydata.org/miniconda.html)/Anaconda)
-
-To install the required Python packages with conda, open a conda prompt and do:
-> conda install pyqt pyqtgraph
-
-### OS X
-For OS X, you'll also need python3 and Qt.  If you get an error when building gmock, cd to the gmock directory, and do
-> CPPFLAGS=-DGTEST_USE_OWN_TR1_TUPLE=1 make -f MsgTools.mk
-
 ## In summary:
 
 Item | Technology
