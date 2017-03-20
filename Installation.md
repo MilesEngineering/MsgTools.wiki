@@ -11,7 +11,7 @@ Other python packages:
 For Windows, you'll need:
 * [cygwin](https://cygwin.com/setup-x86.exe) with make, python3 and python3-yaml (to invoke the code generator)
 * Qt (for GUI applications. you want native windows [Qt 5.8 mingw](https://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe), not cygwin Qt.  Cygwin Qt would work, but look ugly and clunky)
-* Python (for GUI applications. you probably want [Miniconda](http://conda.pydata.org/miniconda.html)/Anaconda)
+* Python (If you don't already have python, or don't know which way to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html))
 
 To install the required Python packages with conda, open a conda prompt and do:
 > conda install pyqt pyqtgraph
