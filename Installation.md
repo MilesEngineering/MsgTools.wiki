@@ -2,7 +2,7 @@ You'll need gnu make, Python3, and Qt5.  There are many ways to satisfy those re
 
 ### Ubuntu packages
 Several Ubuntu packages need to be installed:
-> sudo apt-get install qt5-default python3-pyqt5 python3-yaml python3-numpy python3-pyqt5.qtwebsockets
+> sudo apt-get install qt5-default python3-pyqt5 python3-yaml python3-numpy python3-pyqt5.qtwebsockets python-pyqt5.qtserialport
 
 Other python packages:
 > sudo pip3 install pyqtgraph pylint
