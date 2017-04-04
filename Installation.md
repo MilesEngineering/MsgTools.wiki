@@ -1,8 +1,8 @@
-You'll need gnu make, Python3, and Qt5.  There are many ways to satisfy those requirements on many different systems.  Three typical environments, and a set of instructions for each environment, is below.
+You'll need gnu make, Python3, and several python packages.  There are many ways to satisfy those requirements on many different systems.  Three typical environments, and a set of instructions for each environment, is below.
 
 ### Ubuntu packages
 Several Ubuntu packages need to be installed:
-> sudo apt-get install qt5-default python3-pyqt5 python3-yaml python3-numpy python3-pyqt5.qtwebsockets python3-pyqt5.qtserialport
+> sudo apt-get install python3-pyqt5 python3-yaml python3-numpy python3-pyqt5.qtwebsockets python3-pyqt5.qtserialport
 
 Other python packages:
 > sudo pip3 install pyqtgraph pylint
@@ -10,7 +10,6 @@ Other python packages:
 ### Windows Installers
 For Windows, you'll need:
 * [cygwin](https://cygwin.com/setup-x86.exe) with make, python3 and python3-yaml (to invoke the code generator)
-* Qt (for GUI applications. you want native windows [Qt 5.8 mingw](https://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe), not cygwin Qt.  Cygwin Qt would work, but look ugly and clunky)
 * Python (If you don't already have python, or don't know which way to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html)).
     * To install the required Python packages with conda, open a conda prompt and do:
     > conda install pyqt pyqtgraph
