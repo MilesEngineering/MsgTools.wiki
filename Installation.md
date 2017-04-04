@@ -19,7 +19,7 @@ For OS X, you'll also need python3 and Qt.  Python2 is installed in Mac OS X by 
 > brew install python3
 
 Other python packages:
-> pip3 install pyyaml pyqt pyqtgraph
+> pip3 install pyyaml pyqt5 pyqtgraph
 
 If you get an error when building gmock, cd to the gmock directory, and do
 > CPPFLAGS=-DGTEST_USE_OWN_TR1_TUPLE=1 make -f MsgTools.mk
