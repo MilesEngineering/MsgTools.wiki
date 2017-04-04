@@ -19,5 +19,8 @@ For Windows, you'll need:
 For OS X, you'll also need python3 and Qt.  Python2 is installed in Mac OS X by default, so you'll need to install Python3 on your own.  You could install [Homebrew](https://brew.sh/), then do:
 > brew install python3
 
+Other python packages:
+> pip3 install pyyaml pyqt pyqtgraph
+
 If you get an error when building gmock, cd to the gmock directory, and do
 > CPPFLAGS=-DGTEST_USE_OWN_TR1_TUPLE=1 make -f MsgTools.mk
