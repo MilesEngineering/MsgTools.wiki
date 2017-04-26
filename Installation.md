@@ -5,7 +5,7 @@ Several Ubuntu packages need to be installed:
 > sudo apt-get install python3-pyqt5 python3-yaml python3-numpy python3-pyqt5.qtwebsockets python3-pyqt5.qtserialport
 
 Other python packages:
-> sudo pip3 install pyqtgraph pylint
+> sudo pip3 install pyqtgraph
 
 ### Windows Installers
 For Windows, you'll need:
@@ -20,6 +20,3 @@ For OS X, you'll also need python3 and Qt.  Python2 is installed in Mac OS X by 
 
 Other python packages:
 > pip3 install pyyaml pyqt5 pyqtgraph
-
-If you get an error when building gmock, cd to the gmock directory, and do
-> CPPFLAGS=-DGTEST_USE_OWN_TR1_TUPLE=1 make -f MsgTools.mk
