@@ -10,7 +10,7 @@ Other python packages:
 ### Windows Installers
 For Windows, you'll need:
 * [cygwin](https://cygwin.com/setup-x86.exe) with make, python3 and python3-yaml (to invoke the code generator)
-* Python (If you don't already have python, or don't know which way to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html)).
+* Native Python3, for GUI applications (If you don't already have python, or don't know which way to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html)).
     * To install the required Python packages with conda, open a conda prompt and do:
     > conda install pyqt pyqtgraph
 
