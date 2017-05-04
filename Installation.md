@@ -9,13 +9,12 @@ Other python packages:
 
 ### Windows Installers
 For Windows, you'll need:
-* [cygwin](https://cygwin.com/setup-x86.exe) with make, python3 and python3-yaml (to invoke the code generator)
-* Native Python3, for GUI applications (If you don't already have python, or don't know which way to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html)).
-    * To install the required Python packages with conda, open a conda prompt and do:
+* [cygwin](https://cygwin.com/setup-x86.exe) with gnu make
+* Native Python3.  If you don't already have python, or don't know how to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html).  After installing miniconda, install the required Python packages by executing:
     > conda install pyqt pyqtgraph
 
 ### OS X
-For OS X, you'll also need python3 and Qt.  Python2 is installed in Mac OS X by default, so you'll need to install Python3 on your own.  You could install [Homebrew](https://brew.sh/), then do:
+For OS X, you'll also need python3 and Qt.  Python2 is installed in Mac OS X by default, but you'll need to install Python3 on your own.  You could install [Homebrew](https://brew.sh/), then do:
 > brew install python3
 
 Other python packages:
