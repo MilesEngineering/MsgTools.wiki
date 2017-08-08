@@ -19,3 +19,5 @@ For OS X, you'll also need python3 and Qt.  Python2 is installed in Mac OS X by 
 
 Other python packages:
 > pip3 install pyyaml pyqt5 pyqtgraph
+
+After that, open a terminal, go to the MsgTools directory, and type "make"!
