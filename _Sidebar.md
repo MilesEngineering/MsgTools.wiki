@@ -8,3 +8,4 @@
 **Getting Started**
 * [[Prerequisites]]
 * [Message Syntax](http://htmlpreview.github.io/?https://github.com/MilesEngineering/MsgTools/blob/master/Docs/MessageSyntax.html)
+* [[Starting a New Project]]
