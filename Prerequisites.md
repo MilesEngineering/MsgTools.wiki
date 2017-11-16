@@ -1,13 +1,13 @@
-You'll need gnu make and Python3.  There are many ways to satisfy those requirements on many different systems.  Three typical environments, and a set of instructions for each environment, is below.
+You'll need gnu make, Python3, and the [msgtools python package](https://pypi.python.org/pypi/msgtools/).  There are many ways to satisfy those requirements on many different systems.  Three typical environments, and a set of instructions for each environment, is below.
 
-### Ubuntu packages
+### Ubuntu
 Install python3:
 > sudo apt-get install python3
 
 Install MsgTools:
 > sudo pip3 install msgtools[gui]
 
-### Windows Installers
+### Windows
 For Windows, you'll need:
 * [cygwin](https://cygwin.com/setup-x86.exe) with gnu make
 * Native Python3.  If you don't already have python, or don't know how to install Python, you should probably use [Miniconda](http://conda.pydata.org/miniconda.html).  After installing miniconda, install the required Python packages by executing:
