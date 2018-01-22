@@ -10,5 +10,8 @@
 * [Message Syntax](http://htmlpreview.github.io/?https://github.com/MilesEngineering/MsgTools/blob/master/Docs/MessageSyntax.html)
 * [[Starting a New Project]]
 
+**Utility Pages**
+* [[Android Server]]
+
 **Recipes**
 * [[How MsgTools Finds and Uses Generated Code]]
