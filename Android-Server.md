@@ -35,3 +35,60 @@ _./gradlew -Pplugindir=../../MyAndroidServer -Pmsgdir=../../obj/CodeGenerator/Ja
 MyAndroidServer should have a _msgplugin_ folder/package beneath it with Message.java and MessageHandler.java files.
 
 This arrangement works well if you are not modifying the app.  Once you start customizing the app you'll probably be using Android Studio and you will have to do some custom Gradle setup to include the plugin and generated message code if you want to see this code within Android studio.  You can overload the existing MsgTools Gradle file pretty easily to handle your own configuration.
+
+# Security
+The app supports SSL connections for Websockets, allowing you to connect with web apps.  To enable SSL it's recommended that you create your own CA, and sign a cert for your copy of Android Server.  There are definitely slightly easier ways to handle SSL, this covers the first cut run at it.
+
+**CAUTION: Performing these steps will allow ANY certificate signed by your CA to be accepted.  This means that if the private key for you CA gets out anyone can bypass security on your device.  You should only perform these steps on a device that does not have access to personal information!**
+
+In order to allow apps from a secure host site to connect to AndroidServer on an Android device, you need to setup a self-signed cert to make your tablet based browser trust AndroidServer.  The process is as easy as uploading some files to your SD card and installing a root CA cert you create on Android.
+
+AndroidServer looks for a cert (androidserver.p12) signed by Road Runner on the sdcard that will be used for incoming connections and a file called password.txt with the certificate password.  AndroidServer looks in sdcard/MessageServer for these files.  If this cert is not found then AndroidServer will set itself up for insecure sockets.  You will see WSS as the protocol, instead of WS, on the AndroidServer screen if SSL was properly setup.
+
+You will generate and install a PEM file as the CA cert file on Android, and upload a second p12 cert file for AndroidServer to use.  Massive thanks to [Brad Tousenard](https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/) for his most excellent article on all this!
+
+Here are the steps:
+
+## Generating New Certs
+If you would like to generate a set of certs yourself, or the original certs are lost or compromised these are the steps you should follow to generate a new Road Runner CA cert.  You will need to install openssl before proceeding.
+
+1. Create a private key for the root CA cert
+`openssl genrsa -des3 -out myca.key 2048`
+
+2. Create a CA cert
+`openssl req -x509 -new -nodes -key roadrunner.key -sha256 -days 36500 -out myca.pem`
+
+3. Create a new private key for Android Server
+`openssl genrsa -out androidserver.key 2048`
+
+4. Create a CSR
+`openssl req -new -key androidserver.key -out androidserver.csr`
+
+5. Create an EXT file - modify the DNS entries for your purposes.  We're setting up for local host only here.
+
+`authorityKeyIdentifier=keyid,issuer`
+`basicConstraints=CA:FALSE`
+`keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment`
+`subjectAltName = @alt_names`
+
+`[alt_names]`
+`DNS.1 = localhost:5679`
+`DNS.2 = 127.0.0.1:5679`
+
+6. Generate a My CA signed cert`
+`openssl x509 -req -in androidserver.csr -CA myca.pem -CAkey roadrunner.key -CAcreateserial -out androidserver.crt -days 36500 -sha256 -extfile androidserver.ext`
+
+7. Convert the cert to PKCS12
+`openssl pkcs12 -export -in androidserver.crt -inkey androidserver.key -out androidserver.p12 -CAfile myca.pem -caname root`
+
+8. Create and upload a a password.txt file so Android Server can access the cert.
+
+## Install On Device
+1. Upload password.txt, myca.pem and androidserver.p12 to your tablet at /sdcard/MessageServer/, via Android File Manager or ADB. Make sure you run Android server at least once to create the MessageServer directory.  Or create the MessageServer directory yourself.  Here are sample ADB commands
+2. Install the myca.pem on Android's user keychain by opening the file manager, navigating to /sdcard/MessageServer and clicking on myca.pem.  This makes your CA a trusted CA and Chromium will be willing to establish a connection.
+
+Here is a sample ADB command set for uploading the certs to your device:
+
+`adb push androidserver.p12 /sdcard/MessageServer/
+adb push myca.pem /sdcard/MessageServer/
+adb push password.txt /sdcard/MessageServer/`
