@@ -89,6 +89,6 @@ If you would like to generate a set of certs yourself, or the original certs are
 
 Here is a sample ADB command set for uploading the certs to your device:
 
-`adb push androidserver.p12 /sdcard/MessageServer/
-adb push myca.pem /sdcard/MessageServer/
-adb push password.txt /sdcard/MessageServer/`
+`adb push androidserver.p12 /sdcard/MessageServer/`
+`adb push myca.pem /sdcard/MessageServer/`
+`adb push password.txt /sdcard/MessageServer/`
