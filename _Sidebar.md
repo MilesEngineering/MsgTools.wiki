@@ -15,3 +15,4 @@
 
 **Recipes**
 * [[How MsgTools Finds and Uses Generated Code]]
+* [[How to initialize a new web app]]
