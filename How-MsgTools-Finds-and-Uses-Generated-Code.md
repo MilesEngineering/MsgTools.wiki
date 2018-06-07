@@ -7,3 +7,6 @@ The MsgTools utilities are Python based, and therefore require that you generate
 The algorithm is fairly straightforward.  MsgTools looks for the directory obj/CodeGenerator/Python.  It starts by looking in ../../.. (which should be a level above MsgTools by default.  From there MsgTools looks at the current working directory, and then checks each higher folder until the root directory is reached.
 
 Messaging does provide an argument that allows you to specify your own directory, however most of the MsgTools utilities don't support this option at this time.
+
+## Specifying Message Location
+Most tools also support a --msgdir command line option that allows you to specify where generated code is located.  Try the -h option for the tool your interested in to see if this option is supported.
