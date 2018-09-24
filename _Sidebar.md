@@ -12,6 +12,7 @@
 
 **Utility Pages**
 * [[Android Server]]
+* [[Python2 Support]]
 
 **Recipes**
 * [[How MsgTools Finds and Uses Generated Code]]
