@@ -77,11 +77,11 @@ def main():
 
     print('CONNECTED')
 
-    msg = Messaging.MsgClassFromName['Network.Connect']()
+    msg = Messaging.MsgFactory(None, name='Network.Connect')
     msg.SetName('TestPy2')
     s.send(msg.rawBuffer())
 
-    msg = Messaging.MsgClassFromName['Network.MaskedSubscription']()
+    msg = Messaging.MsgFactory(None, name='Network.MaskedSubscription')
     s.send(msg.rawBuffer())
 
     try:
