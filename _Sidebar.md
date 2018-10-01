@@ -12,8 +12,8 @@
 
 **Utility Pages**
 * [[Android Server]]
-* [[Python2 Support]]
 
 **Recipes**
 * [[How MsgTools Finds and Uses Generated Code]]
 * [[How to initialize a new web app]]
+* [[How to use generated code with Python 2]]
