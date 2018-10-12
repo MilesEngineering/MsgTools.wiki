@@ -1,6 +1,6 @@
 The code generator is written in Python, and supports reading message definitions in JSON and YAML.  Because Python's JSON and YAML parsing outputs Python Dictionaries, it's trivial to support both.
 
-The Message Tools (MsgServer, MsgScope, MsgInspector) need to be cross-platform, and Qt5 has been chosen as the toolkit.  Python GUI applications require Python3 and Qt 5.x.  The main development platforms are linux, specifically Ubuntu 16.04, and cygwin on Windows 10.  For GUI applications on windows, it is recommended to use native Python (preferably miniconda/anaconda) with native Qt, not cygwin Python.
+The Message Tools (MsgServer, MsgScope, MsgInspector, MsgDebug, MsgScript, etc.) need to be cross-platform, and Qt5 has been chosen as the toolkit.  Python GUI applications require Python3 and Qt 5.x.  The main development platforms are linux, specifically Ubuntu 16.04, and cygwin on Windows 10.  For GUI applications on windows, it is recommended to use [native Python](https://www.python.org/downloads/windows/) with native Qt, not cygwin Python.
 
 ## In summary:
 
