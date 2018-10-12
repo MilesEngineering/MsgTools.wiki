@@ -18,17 +18,23 @@ tc1 = Messaging.Messages.TestCase1(FieldC=[3,2,1], FieldE=2.71828)
 ```
 tc1.FieldB = 3
 tc1.SetFieldB(3)
-tc1.SetFieldC(2, 3) # array element number 2 (0-based indexing)
-tc1.FieldC = [8,6,7] # first three array elements
+# array element number 2 (0-based indexing)
+tc1.SetFieldC(2, 3)
+# first three array elements
+tc1.FieldC = [8,6,7]
 ```
 
 ### Getting fields
 ```
 tc1.GetFieldA()
-tc1.FieldA # same as above
-tc1.FieldC # gets *entire* array
-tc1.GetFieldC(2) # just one element
-tc1.FieldC[2] # same as above, but much less efficient.  Gets entire array then only uses one element.
+# same as above
+tc1.FieldA
+# gets *entire* array
+tc1.FieldC
+# just one element
+tc1.GetFieldC(2)
+# same as above, but much less efficient.  Gets entire array then only uses one element.
+tc1.FieldC[2]
 ```
 
 ### CSV and JSON
