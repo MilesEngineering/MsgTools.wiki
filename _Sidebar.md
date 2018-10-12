@@ -17,3 +17,4 @@
 * [[How MsgTools Finds and Uses Generated Code]]
 * [[How to initialize a new web app]]
 * [[How to use generated code with Python 2]]
+* [[How to write your own Python apps]]
