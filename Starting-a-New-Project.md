@@ -1,1 +1,1 @@
-You'll need a Makefile, YAML files for your headers and messages.  Soon there will be a command-line utility to generate a starting point of these for you.  Until then, either dig into the code to figure out how to do it yourself, or bug Miles to implement the utility.
+You'll need a Makefile, YAML files for your headers and messages.  There's a good example of that at https://github.com/MilesEngineering/MsgToolsExample
