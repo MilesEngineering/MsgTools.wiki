@@ -1,1 +1,1 @@
-You'll need a Makefile, YAML files for your headers and messages.  There's a good example of that at https://github.com/MilesEngineering/MsgToolsExample
+You'll need a Makefile, YAML files for your headers and messages.  There's a good example of that at [MsgToolsExample](https://github.com/MilesEngineering/MsgToolsExample).  Check out the MsgToolsExample [license](https://github.com/MilesEngineering/MsgToolsExample/blob/master/LICENSE) to confirm that you are free to copy all of those YAML files, and derive any new YAML files from them.
