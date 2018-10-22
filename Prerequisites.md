@@ -34,4 +34,4 @@ pip3 install msgtools[gui]
 
 
 ## Done!
-MsgTools is installed and ready to use!  You need to define your systems' binary messages in YAML.  If you don't yet have YAML for your project, [https://github.com/MilesEngineering/MsgToolsExample](MsgToolsExample) is an excellent example, as well as live demo.  Clone MsgToolsExample, open a terminal, go to the MsgToolsExample directory, and type "make" to run msgparser on all the example messages.  Then run msglauncher (or individual msgtools commands such as msgserver/msgscope/msgscript/msgdebug/msginspector).
+MsgTools is installed and ready to use!  You need to define your systems' binary messages in YAML.  If you don't yet have YAML for your project, [MsgToolsExample](https://github.com/MilesEngineering/MsgToolsExample) is an excellent example, as well as live demo.  Clone MsgToolsExample, open a terminal, go to the MsgToolsExample directory, and type "make" to run msgparser on all the example messages.  Then run msglauncher (or individual msgtools commands such as msgserver/msgscope/msgscript/msgdebug/msginspector).
