@@ -3,9 +3,13 @@ You'll need gnu make, Python3, and the [msgtools python package](https://pypi.py
 ### Ubuntu
 Install python3:
 ```
-sudo apt-get install python3
+sudo apt-get install python3 python3-pip
 ```
 Install MsgTools:
+```
+pip3 install msgtools[gui] --user
+```
+-- or --
 ```
 sudo pip3 install msgtools[gui]
 ```
